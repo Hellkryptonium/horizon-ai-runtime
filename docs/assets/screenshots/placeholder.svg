@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">Screenshot placeholder</title>
+  <desc id="description">A neutral placeholder reserved for a real Horizon application screenshot.</desc>
+  <style>
+    :root { color-scheme: light dark; }
+    .frame { fill: #f6f8fa; stroke: #d0d7de; }
+    .mark { fill: none; stroke: #6e7781; }
+    .title { fill: #24292f; font: 500 30px ui-sans-serif, system-ui, sans-serif; }
+    .hint { fill: #57606a; font: 400 18px ui-sans-serif, system-ui, sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #161b22; stroke: #30363d; }
+      .mark { stroke: #8b949e; }
+      .title { fill: #e6edf3; }
+      .hint { fill: #8b949e; }
+    }
+  </style>
+  <rect class="frame" x="1" y="1" width="1598" height="898" rx="8" />
+  <g class="mark" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(758 365)">
+    <rect x="0" y="0" width="84" height="62" rx="5" />
+    <path d="M0 16h84M28 0v16m28-16v16M15 31h12m14 0h28M15 44h34" />
+  </g>
+  <text class="title" x="800" y="492" text-anchor="middle">Screenshot placeholder</text>
+  <text class="hint" x="800" y="530" text-anchor="middle">Replace with an actual Horizon capture</text>
+</svg>
