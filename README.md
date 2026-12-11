@@ -12,7 +12,7 @@
 
 <!-- Replace with the real dashboard capture: docs/assets/screenshots/frontend/dashboard.webp -->
 <p align="center">
-  <img src="docs/assets/screenshots/placeholder.svg" alt="Dashboard screenshot placeholder" width="100%">
+  <img src="docs/assets/screenshots/dashboard.png" alt="Dashboard screenshot placeholder" width="100%">
 </p>
 
 ## Overview
@@ -99,23 +99,23 @@ The scheduler is a separate resource-selection API, not an automatic deployment-
   </thead>
   <tbody>
     <tr>
-      <td align="center"><!-- docs/assets/screenshots/frontend/dashboard.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Dashboard screenshot placeholder" width="100%"></td>
-      <td align="center"><!-- docs/assets/screenshots/frontend/workers.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Worker management screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/frontend/dashboard.webp --><img src="docs/assets/screenshots/dashboard2.png" alt="Dashboard screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/frontend/workers.webp --><img src="docs/assets/screenshots/workermanagement.png" alt="Worker management screenshot placeholder" width="100%"></td>
     </tr>
     <tr><th scope="col">Model catalog</th><th scope="col">Deployment wizard</th></tr>
     <tr>
-      <td align="center"><!-- docs/assets/screenshots/frontend/models.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Model catalog screenshot placeholder" width="100%"></td>
-      <td align="center"><!-- docs/assets/screenshots/frontend/deployment.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Deployment wizard screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/frontend/models.webp --><img src="docs/assets/screenshots/modelcatalog.png" alt="Model catalog screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/frontend/deployment.webp --><img src="docs/assets/screenshots/deployment.png" alt="Deployment wizard screenshot placeholder" width="100%"></td>
     </tr>
     <tr><th scope="col">Inference playground</th><th scope="col">Marketplace</th></tr>
     <tr>
-      <td align="center"><!-- docs/assets/screenshots/frontend/inference.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Inference playground screenshot placeholder" width="100%"></td>
-      <td align="center"><!-- docs/assets/screenshots/frontend/marketplace.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Marketplace screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/frontend/inference.webp --><img src="docs/assets/screenshots/playground.png" alt="Inference playground screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/frontend/marketplace.webp --><img src="docs/assets/screenshots/marketplace.png" alt="Marketplace screenshot placeholder" width="100%"></td>
     </tr>
     <tr><th scope="col">Operations</th><th scope="col">Worker terminal</th></tr>
     <tr>
-      <td align="center"><!-- docs/assets/screenshots/frontend/operations.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Operations screenshot placeholder" width="100%"></td>
-      <td align="center"><!-- docs/assets/screenshots/worker/terminal.webp --><img src="docs/assets/screenshots/placeholder.svg" alt="Worker terminal screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/frontend/operations.webp --><img src="docs/assets/screenshots/operations.png" alt="Operations screenshot placeholder" width="100%"></td>
+      <td align="center"><!-- docs/assets/screenshots/worker/terminal.webp --><img src="docs/assets/screenshots/workerterminal.png" alt="Worker terminal screenshot placeholder" width="100%"></td>
     </tr>
   </tbody>
 </table>
